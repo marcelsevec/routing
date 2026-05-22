@@ -1,0 +1,12 @@
+countries:
+  url: https://raw.githubusercontent.com/mledoze/countries/master/countries.json
+  connect-timeout: 5s
+  read-timeout: 15s
+
+server:
+  port: 8080
+
+logging:
+  level:
+    sk.sevec.task.routing: INFO
+
